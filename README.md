@@ -1,2 +1,0 @@
-# EchoWindScripts
-📃📃 Echo Wind Scripts 📃📃 
